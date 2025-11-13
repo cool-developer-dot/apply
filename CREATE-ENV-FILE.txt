@@ -1,0 +1,40 @@
+====================================================================
+📝 CREATE YOUR .env FILE - COPY THIS EXACT CONTENT
+====================================================================
+
+STEP 1: Create a new file named ".env" (without quotes) in:
+C:\Users\mfara\Desktop\apply\.env
+
+STEP 2: Copy everything between the lines below into that file:
+
+-------- START COPYING FROM HERE --------
+MONGODB_URI=mongodb+srv://mfaranakbar30_db_user:4tUDyWe60UXrI5X0@cluster0.rxyynas.mongodb.net/student_applications?retryWrites=true&w=majority&appName=Cluster0
+PORT=5000
+NODE_ENV=production
+-------- STOP COPYING HERE --------
+
+STEP 3: Save the file as ".env" (NOT .env.txt!)
+
+====================================================================
+✅ VERIFICATION STEPS
+====================================================================
+
+After creating the file:
+
+1. Open PowerShell in your project directory
+2. Run: Get-Content .env
+3. You should see the 3 lines above
+
+====================================================================
+🚀 THEN START YOUR SERVER
+====================================================================
+
+npm install
+npm start
+
+You should see:
+✅ Connected to MongoDB successfully
+
+====================================================================
+
+
